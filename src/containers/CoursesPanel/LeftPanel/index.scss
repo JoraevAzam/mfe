@@ -1,0 +1,38 @@
+.ulWrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+  padding: 10px;
+  border-radius: 16px;
+
+  li {
+    display: flex;
+    flex-direction: column; /* иконка сверху, текст снизу */
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 8px;
+    border-radius: 12px;
+    color: #1f2937; /* базовый цвет и текста, и иконки */
+    transition: background-color .2s ease, color .2s ease, transform .1s ease;
+
+    /* размер лучше задать через CSS, а не inline */
+    svg {
+      font-size: 34px;
+      transition: color .2s ease;
+    }
+
+    &:hover {
+      background: #f3f4f6; /* фон по ховеру (по желанию) */
+      color: #F59E0B; /* иконка тоже поменяет цвет, т.к. наследует currentColor */
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+
+    /* маленький клик-эффект */
+  }
+}

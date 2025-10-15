@@ -1,0 +1,149 @@
+ul, li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-menu-collapse {
+  width: 100vw;
+  position: absolute;
+  left: 0;
+}
+
+.learner-variant-header {
+  a {
+    // needed to make the link not resize the header
+    border-bottom: 2px solid transparent;
+  }
+  .course-link {
+    border-bottom: 2px solid !important;
+  }
+
+  .course-link:hover {
+    border-bottom: inherit !important;
+  }
+}
+
+.nav-small-menu {
+  > * {
+    justify-content: flex-start !important;
+
+    border-radius: 0 !important;
+    border-top: 1px solid #ddd !important;
+
+    &::after {
+      content: '\00BB';
+      padding-left: 10px;
+    }
+  }
+}
+
+.logo {
+  // copy from legacy dashboard
+  height: 40px;
+}
+
+/////////
+.site-header-desktop .main-nav .nav-link.active{
+  color: #3395D2;
+  background: transparent;
+}
+.menu-trigger{
+  border: 0
+}
+
+.hd-link{
+  color: black;
+  font-size: 16px;
+  font-weight: 300;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.ldh-header .pgn__header,
+.ldh-header .pgn__primary-navigation {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+
+
+///
+.pgn__menu-item{
+  height: fit-content;
+  width: auto;
+
+}
+.pgn__menu{
+  display: flex;
+  width: auto;
+  flex-direction: column;
+}
+.pgn__menu .pgn__menu-item{
+  width: auto;
+  padding: 20px 10px;
+  height: auto;
+  justify-content: center;
+}
+.pgn__menu .pgn__menu-item .pgn__menu-item-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pgn__menu-item-content-spacer{
+  display: none;
+}
+
+
+/* Корневой контейнер пункта меню Paragon */
+.pgn__menu-item {
+  position: relative;
+  color: inherit;
+  padding-right: 18px;          /* место под правый бордер */
+}
+
+/* Окрашиваем иконку в цвет пункта */
+.pgn__menu-item .menuIcon {
+  color: var(--menu-color);
+  transition: transform .15s ease;
+}
+.pgn__menu-item:hover .menuIcon { transform: translateY(-1px); }
+
+/* Правый бордер в цвет иконки — по hover и когда пункт активен */
+.pgn__menu-item::after {
+  content: '';
+  position: absolute;
+  right: 6px;
+  top: 16%;
+  height: 68%;
+  border-right: 0 solid var(--menu-color);
+  transform: scaleY(0);
+  transform-origin: center;
+  transition: transform .18s ease, border-right-width .18s ease;
+}
+.pgn__menu-item:hover::after,
+.pgn__menu-item.activeTab::after {
+  border-right-width: 3px;
+  transform: scaleY(1);
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+}
+
+/* Если хотите, чтобы текст активного пункта был в цвете */
+.pgn__menu-item.activeTab { color: var(--menu-color) !important;   border-radius: 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.pgn__menu .pgn__menu-item,
+.pgn__menu .pgn__menu-item:hover,
+.pgn__menu .pgn__menu-item:focus,
+.pgn__menu .pgn__menu-item.active,
+.pgn__menu .pgn__menu-item.activeTab {
+  background-color: transparent !important;
+}
+.pgn__menu .pgn__menu-item:hover {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 10px;
+}
+
+
